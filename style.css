@@ -27,7 +27,7 @@ body{
        background:#ff9900e5 ;
        box-shadow:0px 0px 40px 20px #ff9900e5 ;
        position: relative;
-       animation: hasan 3s ease-out ;
+       animation: box2 3s ease-out ;
    }
    .box3{
        width: 15px;
@@ -36,7 +36,7 @@ body{
        border-top-right-radius: 10px;
        border-bottom-right-radius: 10px;
    }
-   @keyframes hasan {
+   @keyframes box2 {
        from{
             box-shadow:0px 0px 0px 0px transparent;
              background:#d3d3d3e5 ;             
