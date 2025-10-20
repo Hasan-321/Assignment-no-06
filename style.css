@@ -1,0 +1,58 @@
+body{
+    animation: body  3s ease-out;
+    background: #ff99019a;        
+   }
+   
+   h1{
+       text-decoration:underline;
+       text-decoration-style:dashed ;
+   }
+   .parent {
+       display: flex;
+       position: relative;
+       left:35%;
+   }
+
+   .box1 {
+       width: 15px;
+       height: 18px;
+       background: rgb(202, 200, 200);
+       border-top-left-radius: 10px;
+       border-bottom-left-radius: 10px;
+   }
+   .box2{
+       width: 300px;
+       height: 18px;
+       background:#f0eeede5;
+       background:#ff9900e5 ;
+       box-shadow:0px 0px 40px 20px #ff9900e5 ;
+       position: relative;
+       animation: hasan 3s ease-out ;
+   }
+   .box3{
+       width: 15px;
+       height: 18px;
+       background: rgb(202, 200, 200);
+       border-top-right-radius: 10px;
+       border-bottom-right-radius: 10px;
+   }
+   @keyframes hasan {
+       from{
+            box-shadow:0px 0px 0px 0px transparent;
+             background:#d3d3d3e5 ;             
+           }
+
+       to{
+       background:#ff9900e5 ;
+       box-shadow:0px 0px 40px 20px #ff9900e5 ;
+       }
+   }
+   @keyframes body {
+       from{
+           background: #050505;
+       }
+
+       to{
+        background: #ff99019a;
+       }
+   }
